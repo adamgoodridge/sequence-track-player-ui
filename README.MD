@@ -1,0 +1,1 @@
+This repo will eventually contain the frontend code for the Sequence Track Player (https://github.com/adamgoodridge/sequence-track-player/). For now, it is just a placeholder.
