@@ -1,0 +1,16 @@
+Set up the environment variables in a `.env` file:
+```env
+VITE_BASE_DOMAIN_URL=<<your-domain-here-without-http>>
+```
+
+TO create a Docker image for the application, follow these steps:
+openssl req -x509 -newkey rsa:2048 -keyout key.pem -out cert.pem -days 365 -nodes
+1. Build the application:
+```bash
+docker build -t sequence-track-player-ui .
+```
+
+2. Run the application:
+```bash
+docker run -p 8443:8443 sequence-track-player-ui
+```
